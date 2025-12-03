@@ -5,6 +5,7 @@
 }
 .container{
     border: .2rem solid blue;
+    position: relative;
 }
 header{
     border: .2rem solid black;
@@ -74,3 +75,72 @@ nav>ul>li>a{
     text-decoration: none;
     color:#ff5a25;
 }
+/* section{
+    position: relative;
+} */
+#banner{
+    position: relative;
+    top:3.5rem;
+    display: flex;
+    flex-direction: column;         
+    /* justify-items: center;
+    align-items: center; */
+}
+#banner>img{
+    position: relative;
+    z-index: -1;
+    object-fit: cover;
+    object-position: center;
+    top:.2rem;
+    width: 100%;
+    height:60vh;
+}
+#banner>h3{
+    position: absolute;
+    color: white;
+    font-size: 2rem;
+    z-index: 1;
+    text-align: center;
+}
+.enquiry{
+    /* border: .2rem solid red; */
+    display: flex;
+    margin-top: 5%;
+}
+.enquiry>button{
+    display: flex;
+    justify-content: space-around;
+    margin-left: 70%;
+    color: blue;
+}
+.book{
+    border: .2rem solid blue;
+    /* display: flex; */
+    colour: #e9d9ee;
+}
+.book>h2{
+    border: .2rem solid green;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.ball{
+    /* border: .2rem solid yellow; */
+    display: block;
+    justify-content: space-between;
+}
+.phone{
+    border: .2rem solid orange;
+}
+.phone>h3{
+    /* border: .2rem solid yellow; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.joshua{
+    border: .2rem solid darkcyan;
+    display: flex;
+    display: block;
+}
+
